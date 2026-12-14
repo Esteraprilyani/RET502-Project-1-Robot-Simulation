@@ -93,20 +93,6 @@ Node mencatat tiap perubahan state dan juga ringkasan tiap 2 detik (state, v, w,
 
 ## Anggota Kelompok
 
-1. Muhammad Akbar Iqvi (4222401006)
-2. Prhayogo Eko Sumitro (4222401016)
-3. Ester Aprilyani Pandiangan
-
-## Dokumentasi Simulasi
-
-File simulasi proyek dapat diakses melalui Google Drive:
-
-[Klik di sini untuk melihat simulasi](https://drive.google.com/file/d/1Pcfxbb8E8uyDmcZfL8BiRzr33I5SLmbF/view?usp=drive_link)
-
----
-
-## Anggota Kelompok
-
 1. Muhammad Akbar Iqvi        (4222401006)
 2. Prhayogo Eko Sumitro       (4222401016)
 3. Ester Aprilyani Pandiangan (4222401026)

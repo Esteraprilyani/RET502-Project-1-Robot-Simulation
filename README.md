@@ -88,3 +88,31 @@ Node mencatat tiap perubahan state dan juga ringkasan tiap 2 detik (state, v, w,
 - Celah gerbang sempit: bersih 16 cm antar permukaan bola, robot sampel selebar 6,8 cm (roda luar). Jarak aman di simulasi offline ~2,3 cm per sisi; kalau desain asli lebih lebar, uji ulang.
 - Mode uji `REAL=1 python3 test/sim_offline.py left` memodelkan delay 0,1 s, lag motor, slip, dan bola sebagai penghalang padat.
 - Bila robot menabrak: kurangi `v_max`, naikkan resolusi kamera, atau periksa `/avoider/debug_image`.
+
+---
+
+## Anggota Kelompok
+
+1. Muhammad Akbar Iqvi (4222401006)
+2. Prhayogo Eko Sumitro (4222401016)
+3. Ester Aprilyani Pandiangan
+
+## Dokumentasi Simulasi
+
+File simulasi proyek dapat diakses melalui Google Drive:
+
+[Klik di sini untuk melihat simulasi](https://drive.google.com/file/d/1Pcfxbb8E8uyDmcZfL8BiRzr33I5SLmbF/view?usp=drive_link)
+
+---
+
+## Anggota Kelompok
+
+1. Muhammad Akbar Iqvi        (4222401006)
+2. Prhayogo Eko Sumitro       (4222401016)
+3. Ester Aprilyani Pandiangan (4222401026)
+
+## Dokumentasi Simulasi
+
+File simulasi proyek dapat diakses melalui Google Drive:
+
+[Klik di sini untuk melihat simulasi](https://drive.google.com/file/d/1Pcfxbb8E8uyDmcZfL8BiRzr33I5SLmbF/view?usp=drive_link)
